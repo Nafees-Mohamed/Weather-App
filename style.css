@@ -1,0 +1,47 @@
+h1{
+    font-size: 40px;
+    text-align: center;
+}
+
+input{
+    margin-left: 250px;
+    padding: 8px;
+    width: 200px;
+    border-radius: 12px;
+    border: none;
+    box-shadow: 0 0 8px rgb(0,0,0,0.1);
+}
+input:hover{
+    border: none;
+}
+
+button{
+    padding:9px;
+    height: 38px;
+    width: 38px;
+    border: none;
+    border-radius: 20%;   
+    box-shadow: 0 0 8px rgb(0,0,0,0.1);
+    cursor: pointer;
+}
+.weather-container{
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.weather{
+    
+    width:200px;
+    height: 200px;
+    text-align: center;
+    padding-top: 40px;
+    border-radius: 20px;
+}
+.weather:hover{
+    background-color: rgb(5, 5, 5);
+    p{
+        color: rgb(255, 255, 255);
+    }
+
+}
