@@ -1,47 +1,140 @@
-h1{
-    font-size: 40px;
+body{
+    font-family: sans-serif;
+     background-color:#e8f4fd; 
+}
+
+
+h1 { 
+    font-family: 'Poppins', sans-serif;
     text-align: center;
+    font-weight:600 ;
+}
+.top-container{
+    display: flex;
+    flex-direction: column;
+}
+.input-container{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+   
+}
+
+.error-msg{
+    font-size: 13px;
+    align-self: flex-start;
+    color: rgb(235, 96, 96);
+    min-height: 16px;
+    margin-left: 132px;
+    margin-top: 2px;
 }
 
 input{
-    margin-left: 250px;
     padding: 8px;
-    width: 200px;
+    width: 300px;
     border-radius: 12px;
     border: none;
     box-shadow: 0 0 8px rgb(0,0,0,0.1);
 }
-input:hover{
+input:focus{
+    outline: none;
+}
+input::placeholder{
+    color: #666;
+    font-size: 14px;
+}
+button {
+    background-color: #4a90d9;
+    color: white;
+    padding: 10px;
+    width: 37px;
     border: none;
+    border-radius: 10px;
+    transition: background-color 0.2s ease;
+}
+button:hover {
+    background-color: #357abd;
 }
 
-button{
-    padding:9px;
-    height: 38px;
-    width: 38px;
-    border: none;
-    border-radius: 20%;   
-    box-shadow: 0 0 8px rgb(0,0,0,0.1);
-    cursor: pointer;
-}
 .weather-container{
-    display: flex;
+    display: none;
+    flex-direction: column;
+    gap: 20px;
     justify-content: center;
-    margin-top: 10px;
+    align-items: center;
 }
 
-.weather{
-    
-    width:200px;
-    height: 200px;
+.middle{
+    display: flex;
+    gap: 20px;
+}
+
+.low{
+    display: flex;
+    gap: 20px;
+}
+.js-city{
+    font-weight: 600;
+    font-size: 24px;
+    margin-bottom: 3px;
+}
+.js-description,.js-feels{
+    margin-top: 2px;
+    font-size: 14px;
+    color:#666 ;
     text-align: center;
-    padding-top: 40px;
-    border-radius: 20px;
 }
-.weather:hover{
-    background-color: rgb(5, 5, 5);
-    p{
-        color: rgb(255, 255, 255);
-    }
+.js-temp{
+    font-weight: 600;
+    font-size: 54px;
+    margin: 2px ;
+}
 
+.humidity,.wind,.visible,.sunrise,.sunset{
+    background-color:#ffffff;
+    border: 1px solid #cce3f5;
+    padding: 5px 20px;
+    border-radius: 20px;
+    width: 100px;
+    transition: all 0.25s ease;
+}
+
+.humidity:hover, .wind:hover, .visible:hover,
+.sunrise:hover, .sunset:hover {
+    background-color: #4a90d9;
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(74, 144, 217, 0.3);
+    border-color: transparent;
+    cursor: default;
+}
+
+
+.humidity:hover .sub-head,
+.wind:hover .sub-head,
+.visible:hover .sub-head,
+.sunrise:hover .sub-head,
+.sunset:hover .sub-head {
+    color: #dceffe;   
+}
+
+.humidity:hover .js-humidity,
+.wind:hover .js-wind,
+.visible:hover .js-visible,
+.sunrise:hover .js-sunrise,
+.sunset:hover .js-sunset {
+    color: #ffffff;
+}
+.js-humidity,.js-wind,.js-visible,.js-sunrise,.js-sunset{
+    font-weight: 600;
+    font-size: 20px;
+    margin-top: 4px;
+    text-align: center;
+}
+
+.sub-head{
+    font-weight: 100;
+    color:#666;
+    font-size: 12px;
+    margin-bottom: 4px;
+    text-align: center;
 }

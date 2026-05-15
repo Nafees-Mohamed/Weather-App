@@ -8,16 +8,50 @@
 </head>
 <body>
     <h1>Weather</h1>
-    <input placeholder="Enter City" class="city">
-    <button class="search">🔍︎</button>
+    <div class="top-container">
+        <div class="input-container">
+            <input placeholder="Enter city" class="city">
+            <button class="search">🔍︎</button>
+        </div>
+        <div><p class="error-msg"></p>
+    </div>
+
+
 
     <div class="weather-container">
         <div class="weather">
-            <p>Temprature :<span class="js-temp">--</span></p>
-            <p>Humidity :<span class="js-humidity">--</span></p>
-            <p>Wind Speed :<span class="js-wind">--</span></p>
-        </div>
+            <p class="js-city"> </p>
+            <p class="js-description"></p>
+            <p class="js-temp"></p>
+            <p class="js-feels"></p>
+        </div>  
+        <div class="middle">
+            
+            <div class="humidity">
+                <p class="sub-head">Humidity</p>
+                <p class="js-humidity"></p>
+            </div>
 
+            <div class="wind">
+                <p class="sub-head">Wind Speed</p>
+                <p class="js-wind"></p>
+            </div>
+
+            <div class="visible">
+                <p class="sub-head">Visibility</p>
+                <p class="js-visible"></p>
+            </div>
+        </div>
+        <div class="low">
+            <div class="sunrise">
+                <p class="sub-head">Sunrise</p>
+                <p class="js-sunrise"></p>
+            </div>
+            <div class="sunset">
+                <p class="sub-head">Sunset</p>
+                <p class="js-sunset"></p>
+            </div>
+        </div>
     </div>
     <script src="script.js"></script>
     
