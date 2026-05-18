@@ -8,22 +8,29 @@
 </head>
 <body>
     <h1>Weather</h1>
+
     <div class="top-container">
         <div class="input-container">
-            <input placeholder="Enter city" class="city">
+            <div class="input-wrapper">
+                <input placeholder="Enter city" class="city">
+                <div class="history-container"></div>
+            </div>
             <button class="search">🔍︎</button>
         </div>
-        <div><p class="error-msg"></p>
+        <div><p class="error-msg"></p></div>
+      
     </div>
 
 
-
+    <p class="empty-state">🔍 Search a city to see the weather.</p>
     <div class="weather-container">
         <div class="weather">
             <p class="js-city"> </p>
+            <img class="js-icon" src="" alt="weather icon"> 
             <p class="js-description"></p>
             <p class="js-temp"></p>
             <p class="js-feels"></p>
+            
         </div>  
         <div class="middle">
             
