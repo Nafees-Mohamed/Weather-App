@@ -11,7 +11,6 @@ searchbar.addEventListener('click',()=>{
     });
 cityInput.addEventListener('focus',showHistory);
 
-
 document.addEventListener('click', (e) => {
     if (!e.target.closest('.input-wrapper') ) {
         document.querySelector('.history-container').innerHTML = '';
